@@ -1,0 +1,21 @@
+# ROS build artifacts
+/build/
+/install/
+/log/
+/logs/
+
+# Editor files
+/.vscode/
+
+# MAVLink / SITL files
+*.bin
+*.tlog
+*.raw
+*.parm
+
+# Terrain data
+/terrain/
+# Ignore VS Code everywhere
+.vscode/
+**/.vscode/
+
